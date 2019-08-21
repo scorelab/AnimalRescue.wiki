@@ -1,0 +1,5 @@
+A common sight on today’s streets is the number of abandoned animals languishing on the streets suffering with injuries and disease and live without any shelter. The silent suffering of these souls caught the attention of dynamic, animal lover, so Animal Rescue App initiative to develop a mobile app to track animals that are in need of help. Animal Rescue App Connect animal lovers, vets, and other NGOs in real time. They Can Track the Animals That Actually Need the Help. 
+
+How It Works:
+
+People can start by signup to the application using Facebook or Google. When someone comes across a sick or injured or languishing animal on the road and is unable to attend to it, can use the app to send a message across through the app to anyone in the vicinity to help. Take a picture of the animal and the Set the location. Then select the type of animal and some Description about the Animal. Then The Peoples who Love to help that animal would attend to it. Then they can update the status of that Animal As well. And also app will provide a category wise searching in order to help the people to easily come across animals that need help.
